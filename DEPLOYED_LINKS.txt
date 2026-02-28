@@ -1,0 +1,2 @@
+Frontend(Vercel): https://course-management-system-hazel.vercel.app/
+Backend(Render): https://mern-test-gaurikabhatt27.onrender.com
